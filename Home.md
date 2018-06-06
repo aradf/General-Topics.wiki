@@ -1,4 +1,5 @@
-These are the related links:
-[c plus plus](http://www.cplusplus.com/)
+C++ related topics:
+
+[c plus plus training](http://www.cplusplus.com/)
 
 
