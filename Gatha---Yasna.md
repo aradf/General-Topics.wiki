@@ -3,9 +3,9 @@
 
 [Meditation Mantra-Prayer - Zarathushtra Gita](https://www.youtube.com/watch?v=HQ_VmdywrZY)
 
-[Ashem vohu by Mobed Firoozgari اشم وهو موبد فیروزگری ](https://www.youtube.com/watch?v=hpGyQeBAh8Q)
+[Ashem vohu by Mobed Firoozgari اشم وهو موبد فیروزگری](https://www.youtube.com/watch?v=hpGyQeBAh8Q)
 
-https://www.youtube.com/watch?v=Xg1Ho_ZOG6M >خشت خام - نوبت نوزدهم - گفتگوی حسین دهباشی با اردشیر خورشیدیان رئیس انجمن زرتشتیان تهران - YouTube</A>
+[ گفتگوی حسین دهباشی با اردشیر خورشیدیان رئیس انجمن زرتشتیان تهران](https://www.youtube.com/watch?v=Xg1Ho_ZOG6M)
 
 https://www.youtube.com/watch?v=6l0KFNHVlU0 >موبد کامران جمشیدی ۲۰۱۲-۱۰-۱۱ - YouTube</A>
 https://www.youtube.com/watch?v=KUoLLUZGwmo >نخستین نشست کلاسهای آموزشی دین زرتشتی - YouTube</A>
