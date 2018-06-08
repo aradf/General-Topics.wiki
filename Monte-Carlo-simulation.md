@@ -27,9 +27,12 @@ http://www.srim.org/
 https://docs.python.org/3.6/tutorial/index.html
 http://www.visitusers.org/index.php?title=User_Documentation
 https://uw-ne.slack.com/messages/general/
-https://www.visitusers.org/index.php?title=VisIt-tutorial-basics
-https://wci.llnl.gov/simulation/computer-codes/visit
-http://homework.uoregon.edu/pub/class/sciprog/vtk.html
+
+[Visit Users](https://www.visitusers.org/index.php?title=VisIt-tutorial-basics)
+
+[LANL Simulation](https://wci.llnl.gov/simulation/computer-codes/visit)
+
+[VTK File characteristics](http://homework.uoregon.edu/pub/class/sciprog/vtk.html)
 
 
 
