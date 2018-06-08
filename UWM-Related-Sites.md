@@ -1,4 +1,4 @@
-[CAE Login](https://login.engr.wisc.edu/idp/profile/SAML2/Redirect/SSO?execution=e3s1)
+[CAE Login](https://login.engr.wisc.edu)
 
 [Computer-Aided Engineering](http://www.cae.wisc.edu/)
 
