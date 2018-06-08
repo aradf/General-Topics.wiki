@@ -26,4 +26,4 @@
 
 [Shine - Medical Technologies - Nuclear Engineers](http://careers.shinemed.com/jobs/nuclear-engineers/)
 
-[University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu/" ADD_DATE="1516678401)
+[University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu/")
