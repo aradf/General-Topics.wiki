@@ -1,0 +1,50 @@
+
+[Adagio for Strings](https://www.youtube.com/watch?v=izQsgE0L450)
+
+[adagios Best Relaxing Classical Music](https://www.youtube.com/watch?v=8IKqmLG7v1w)
+
+[Ave Maria](https://www.youtube.com/watch?v=l5cF5GGqVWo)
+
+[Beautiful Relaxing Music Romantic Piano Music](https://www.youtube.com/watch?v=aXYtJB7Qslk)
+
+[Beethoven - Música Clásica Para Estudiar Piano](https://www.youtube.com/watch?v=tIaoih-kHJU)
+
+[Beethoven Love Story ](https://www.youtube.com/watch?v=i__PgJX_5eQ)
+
+[Beethoven Silence](https://www.youtube.com/watch?v=tGtScuFxm6A)  
+
+[Best piano songs by Chopin](https://www.youtube.com/watch?v=yJNG-j9WPBY)
+
+[Clair de Lune (Extended) ](https://www.youtube.com/watch?v=ea2WoUtbzuw)
+
+[Ferdowsi Poetry](https://www.youtube.com/watch?v=dBU9YYpRgrI)
+
+[Fireplace - Best](https://www.youtube.com/watch?v=s_pHRnF0XZY)
+
+[Meditation Mantra-Prayer - Zarathushtra Gita](https://www.youtube.com/watch?v=HQ_VmdywrZY)
+
+[Mozart Classical Music for Relaxation and Studying](https://www.youtube.com/watch?v=1rlU2WQ_Wf4)
+
+[Strauss - The Blue Danube Waltz](https://www.youtube.com/watch?v=ZRXdfKHVjVY)
+
+[study - Pachelbel's Canon](https://www.youtube.com/watch?v=qVn2YGvIv0w)
+
+[Study D Pachelbel's Canon](https://www.youtube.com/watch?v=qVn2YGvIv0w)
+
+[Studying Music (3)](https://www.youtube.com/watch?v=dv2gkMMB6b8)
+
+[Stunning Nature!](https://www.youtube.com/watch?v=Ju86mknumYM)
+
+[The Best of Chopin](https://www.youtube.com/watch?v=wygy721nzRc)
+
+[The Last Samurai - Soundtrack](https://www.youtube.com/watch?v=O1gDqaFIU6I)
+
+[Thor and Jane](https://www.youtube.com/watch?v=s8KMw8afaDE)
+
+[Tropical Beach](https://www.youtube.com/watch?v=qREKP9oijWI)
+
+[Yanni - Reflection Of Passion](https://www.youtube.com/watch?v=eSyZ9t05a-w)
+
+[فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=pWXxJMqwZxU)
+
+[Googoosh - Harf](https://www.youtube.com/watch?v=AWnYuCpKwu8&list=RDAWnYuCpKwu8)
