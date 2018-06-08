@@ -23,10 +23,13 @@
 
 [Python Training](https://docs.python.org/2/tutorial/classes.html)
 
-http://www.srim.org/
-https://docs.python.org/3.6/tutorial/index.html
-http://www.visitusers.org/index.php?title=User_Documentation
-https://uw-ne.slack.com/messages/general/
+[INTERACTIONS OF IONS WITH MATTER](http://www.srim.org/)
+
+[Python Documents](https://docs.python.org/3.6/tutorial/index.html)
+
+[Visit Users Documents](http://www.visitusers.org/index.php?title=User_Documentation)
+
+[UWM Slack](https://uw-ne.slack.com/messages/general/)
 
 [Visit Users](https://www.visitusers.org/index.php?title=VisIt-tutorial-basics)
 
