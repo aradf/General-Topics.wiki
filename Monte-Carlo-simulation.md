@@ -16,3 +16,18 @@
 [Fluka Lectures in PDF](http://www.fluka.org/content/course/NEA/lectures/)
 
 [Fluka Examples](http://www.fluka.org/fluka.php?id=examples&mm2=3)
+
+
+https://laws.lanl.gov/vhosts/mcnp.lanl.gov/pdf_files/
+https://www.youtube.com/playlist?list=PLMuHz_2iOenD7tCTbdU2v9mmLusD_KMbY
+https://docs.python.org/2/tutorial/classes.html
+http://www.srim.org/
+https://docs.python.org/3.6/tutorial/index.html
+http://www.visitusers.org/index.php?title=User_Documentation
+https://uw-ne.slack.com/messages/general/
+https://www.visitusers.org/index.php?title=VisIt-tutorial-basics
+https://wci.llnl.gov/simulation/computer-codes/visit
+http://homework.uoregon.edu/pub/class/sciprog/vtk.html
+
+
+
