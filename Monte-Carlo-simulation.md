@@ -17,10 +17,12 @@
 
 [Fluka Examples](http://www.fluka.org/fluka.php?id=examples&mm2=3)
 
+[LANL Government](https://laws.lanl.gov/vhosts/mcnp.lanl.gov/pdf_files/)
 
-https://laws.lanl.gov/vhosts/mcnp.lanl.gov/pdf_files/
-https://www.youtube.com/playlist?list=PLMuHz_2iOenD7tCTbdU2v9mmLusD_KMbY
-https://docs.python.org/2/tutorial/classes.html
+[MIT OCW Training](https://www.youtube.com/playlist?list=PLMuHz_2iOenD7tCTbdU2v9mmLusD_KMbY)
+
+[Python Training](https://docs.python.org/2/tutorial/classes.html)
+
 http://www.srim.org/
 https://docs.python.org/3.6/tutorial/index.html
 http://www.visitusers.org/index.php?title=User_Documentation
