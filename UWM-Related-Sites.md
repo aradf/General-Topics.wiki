@@ -22,8 +22,8 @@
 
 [Park and Bike-Walk Information](http://transportation.wisc.edu/transportation/parkbike.aspx) 
 
-[Piazza](https://piazza.com/")
+[Piazza](https://piazza.com/)
 
 [Shine - Medical Technologies - Nuclear Engineers](http://careers.shinemed.com/jobs/nuclear-engineers/)
 
-[University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu")
+[University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu)
