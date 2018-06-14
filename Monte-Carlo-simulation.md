@@ -5,6 +5,8 @@
 
 [Geant4 Classes](http://geant4.in2p3.fr/spip.php?rubrique6&lang=en)
 
+[standford slac](http://hypernews.slac.stanford.edu/HyperNews/geant4/login.pl)
+
 [Fluka](http://www.fluka.org/fluka.php)
 
 [Fluka Training Classes](http://www.fluka.org/fluka.php?id=course&sub=program&navig=2&which=heidelberg2011)
