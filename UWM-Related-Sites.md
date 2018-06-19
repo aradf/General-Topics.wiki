@@ -27,3 +27,5 @@
 [Shine - Medical Technologies - Nuclear Engineers](http://careers.shinemed.com/jobs/nuclear-engineers/)
 
 [University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu)
+
+[Python Org](https://www.python.org/downloads/)
