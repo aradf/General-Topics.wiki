@@ -15,6 +15,8 @@
 
 [standford slac](http://hypernews.slac.stanford.edu/HyperNews/geant4/login.pl)
 
+[Geant4 GPS Sources](http://nngroup.physics.sunysb.edu/captain/reference/master/detSim/dox/detSimGPS.html)
+
 --------------------------------------------------------
 
 [Fluka](http://www.fluka.org/fluka.php)
