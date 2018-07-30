@@ -28,6 +28,8 @@
 
 [University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu)
 
+[University of Wisconsin-Madison Alumni Email Login](https://mail.google.com/mail/#inbox)
+
 [Python Org](https://www.python.org/downloads/)
 
 [Python Tree Example](https://docs.python.org/3/library/xml.etree.elementtree.html)
