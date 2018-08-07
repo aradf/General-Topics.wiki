@@ -35,3 +35,5 @@
 [Python Tree Example](https://docs.python.org/3/library/xml.etree.elementtree.html)
 
 [Python Monte-Carlo PI Estimation](https://github.com/drvinceknight/Monte_Carlo_Simulation_for_Estimating_pi/blob/master/Estimate_pi.py)
+
+[Python's Symbolic Logic](https://www.youtube.com/watch?v=EaYEQ30KlWw)
