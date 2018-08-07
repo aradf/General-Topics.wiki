@@ -34,4 +34,4 @@
 
 [Python Tree Example](https://docs.python.org/3/library/xml.etree.elementtree.html)
 
-[Python Monte Carlo for PI estimation](https://github.com/drvinceknight/Monte_Carlo_Simulation_for_Estimating_pi/blob/master/Estimate_pi.py)
+[Python Monte-Carlo PI estimation](https://github.com/drvinceknight/Monte_Carlo_Simulation_for_Estimating_pi/blob/master/Estimate_pi.py)
