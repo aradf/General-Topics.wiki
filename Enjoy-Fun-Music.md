@@ -48,3 +48,5 @@
 [فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=pWXxJMqwZxU)
 
 [Googoosh - Harf](https://www.youtube.com/watch?v=AWnYuCpKwu8&list=RDAWnYuCpKwu8)
+
+[Armenian music with duduk](https://www.youtube.com/watch?v=g2yKBlrU7yg)
