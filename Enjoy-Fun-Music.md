@@ -55,7 +55,7 @@
 
 [Sacred Earth ॐ Inner Peace Music](https://www.youtube.com/watch?v=OHx4SyN7UWc)
 
-[The Gldadiator](https://www.youtube.com/watch?v=NBE-uBgtINg)
+[The Gldadiator](https://www.youtube.com/watch?v=yTzO3aEn-yo)
 
 [Ameno ](https://www.youtube.com/watch?v=ai7sTP6-jrw)
 
