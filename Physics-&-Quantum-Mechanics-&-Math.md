@@ -20,3 +20,4 @@
 
 [The Standard Model](https://www.youtube.com/watch?v=d1zaw-KZX1o&list=PL93B3DDC89C085C1C)
 
+[Numerical Linear Algebra Solves Differential Equation](https://www.youtube.com/watch?v=8dXSm-Uo7cU&t=2685s)
