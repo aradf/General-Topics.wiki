@@ -21,3 +21,5 @@
 [The Standard Model](https://www.youtube.com/watch?v=d1zaw-KZX1o&list=PL93B3DDC89C085C1C)
 
 [Numerical Linear Algebra Solves Differential Equation](https://www.youtube.com/watch?v=8dXSm-Uo7cU&t=2685s)
+
+[Numerical Analysis Eng.](https://www.youtube.com/watch?v=d2hJ_sbd0Vg&list=PLLYQF5WvJdJWIfJ1UFYA2DvM4VT2Ef_86)
