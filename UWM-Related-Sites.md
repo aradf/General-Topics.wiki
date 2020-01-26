@@ -22,7 +22,7 @@
 
 [Park and Bike-Walk Information](http://transportation.wisc.edu/transportation/parkbike.aspx) 
 
-[Piazza](https://piazza.com/)
+[Math 514 - Computational Method](https://www.youtube.com/watch?v=PWXI1tQ8zAo&list=PLLYQF5WvJdJWIfJ1UFYA2DvM4VT2Ef_86&index=9)
 
 [Shine - Medical Technologies - Nuclear Engineers](http://careers.shinemed.com/jobs/nuclear-engineers/)
 
