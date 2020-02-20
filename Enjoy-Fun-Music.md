@@ -29,12 +29,6 @@
 
 [study - Pachelbel's Canon](https://www.youtube.com/watch?v=qVn2YGvIv0w)
 
-[Study D Pachelbel's Canon](https://www.youtube.com/watch?v=qVn2YGvIv0w)
-
-[Studying Music (3)](https://www.youtube.com/watch?v=dv2gkMMB6b8)
-
-[Stunning Nature!](https://www.youtube.com/watch?v=Ju86mknumYM)
-
 [The Best of Chopin](https://www.youtube.com/watch?v=wygy721nzRc)
 
 [The Last Samurai - Soundtrack](https://www.youtube.com/watch?v=O1gDqaFIU6I)
