@@ -28,3 +28,4 @@
 
 [Curve Fitting with Python](https://www.youtube.com/watch?v=Jl-Ye38qkRc)
 
+[Artificial Neural Network - ML](http://cs231n.stanford.edu/)
