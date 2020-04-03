@@ -39,7 +39,7 @@
 
 [Yanni - Reflection Of Passion](https://www.youtube.com/watch?v=eSyZ9t05a-w)
 
-[فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=pWXxJMqwZxU)
+[فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=W8p7TycT-uI)
 
 [Googoosh - Harf](https://www.youtube.com/watch?v=AWnYuCpKwu8&list=RDAWnYuCpKwu8)
 
