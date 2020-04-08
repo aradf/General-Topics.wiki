@@ -16,7 +16,7 @@ General
 
 [Log In to Fidelity Investments](https://login.fidelity.com)
 
-[M4Ufree](http://m4ufree.tv/watch-9fa-the-maze-runner-2014-movie-online-free-m4ufree.html)
+[M4Ufree](http://m4ufree.tv/)
 
 [Netflix](https://www.netflix.com/Login?locale=en-US)
 
