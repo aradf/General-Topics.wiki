@@ -1,3 +1,5 @@
+[UWM On Line Courses] (http://mediasite.engr.wisc.edu/Mediasite/Catalog/Full/7b399ee95a21457491e921a3fe66a51b21/a282d517de35481aa226c5834eec154d14/7b399ee95a21457491e921a3fe66a51b21)
+
 [CAE Login](https://login.engr.wisc.edu)
 
 [Computer-Aided Engineering](http://www.cae.wisc.edu/)
@@ -20,17 +22,11 @@
 
 [NE548](https://piazza.com/wisc/spring2017/neema548/home) 
 
-[Park and Bike-Walk Information](http://transportation.wisc.edu/transportation/parkbike.aspx) 
-
 [Math 514 - Computational Method](https://www.youtube.com/watch?v=PWXI1tQ8zAo&list=PLLYQF5WvJdJWIfJ1UFYA2DvM4VT2Ef_86&index=9)
-
-[Shine - Medical Technologies - Nuclear Engineers](http://careers.shinemed.com/jobs/nuclear-engineers/)
 
 [University of Wisconsin-Madison Email Login](https://wiscmail.wisc.edu)
 
 [University of Wisconsin-Madison Alumni Email Login](https://mail.google.com/mail/#inbox)
-
-[Python Org](https://www.python.org/downloads/)
 
 [Python Tree Example](https://docs.python.org/3/library/xml.etree.elementtree.html)
 
