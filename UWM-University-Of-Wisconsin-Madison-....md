@@ -1,4 +1,4 @@
-[UWM On Line Courses] (http://mediasite.engr.wisc.edu/Mediasite/Catalog/Full/7b399ee95a21457491e921a3fe66a51b21/a282d517de35481aa226c5834eec154d14/7b399ee95a21457491e921a3fe66a51b21)
+[UWM On Line Courses] (http://mediasite.engr.wisc.edu/Mediasite/Catalog/Full)
 
 [CAE Login](https://login.engr.wisc.edu)
 
