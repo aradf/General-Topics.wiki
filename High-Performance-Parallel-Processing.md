@@ -6,8 +6,6 @@
 
 [EP 759 High Performance Computing Lectures and Course](http://sbel.wisc.edu/Courses/ME964/2015/)
 
-[Fedora 23 on a VirtualBox VM](https://wiki.dlib.indiana.edu/display/VarVideo/Installing+Fedora+23+on+a+VirtualBox+VM)
-
 [GTC On-Demand Featured Talks GPU Technology Conference](https://github.com/)
 
 [GTC On-Demand Featured Talks GPU Technology Conference](http://on-demand-gtc.gputechconf.com/gtcnew/on-demand-gtc.php)
@@ -25,11 +23,3 @@
 [OpenMP Liver More](https://computing.llnl.gov/tutorials/openMP/)
 
 [Programming Guide CUDA Toolkit Documentation](http://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
-
-[Curve Fitting with Python](https://www.youtube.com/watch?v=Jl-Ye38qkRc)
-
-[Artificial Neural Network ML](http://cs231n.stanford.edu/)
-
-[Artificial Neural Network Deep Learning](http://neuralnetworksanddeeplearning.com/index.html)
-
-[Scientific Computing with SiPy](https://www.youtube.com/watch?v=ZB7BZMhfPgk&list=PLYx7XA2nY5GcDQblpQ_M1V3PQPoLWiDAC)
