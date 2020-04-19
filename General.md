@@ -1,7 +1,5 @@
 General
 
-[Amazon.com - Your Account](https://www.amazon.com/gp/css/homepage.html)
-
 [amazon](https://www.amazon.com/)
 
 [Amica Insurance](https://www.amica.com/)
