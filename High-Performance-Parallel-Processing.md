@@ -28,6 +28,8 @@
 
 [Curve Fitting with Python](https://www.youtube.com/watch?v=Jl-Ye38qkRc)
 
-[Artificial Neural Network - ML](http://cs231n.stanford.edu/)
+[Artificial Neural Network I - ML](http://cs231n.stanford.edu/)
+
+[Artificial Neural Network II] (https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&index=1)
 
 [Scientific Computing with SiPy](https://www.youtube.com/watch?v=ZB7BZMhfPgk&list=PLYx7XA2nY5GcDQblpQ_M1V3PQPoLWiDAC)
