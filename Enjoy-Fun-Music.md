@@ -43,6 +43,10 @@
 
 [Googoosh - Harf](https://www.youtube.com/watch?v=AWnYuCpKwu8&list=RDAWnYuCpKwu8)
 
+[Googoosh - Parandeh گوگوش - پرند](https://www.youtube.com/watch?v=8CAr-tRO404&list=RD8CAr-tRO404&start_radio=1)
+
+[Break Free Anxiety & Fear](https://www.youtube.com/watch?v=3I5L2otW4r8&t=129s)
+
 [Armenian music with duduk](https://www.youtube.com/watch?v=g2yKBlrU7yg)
 
 [George Winston](https://www.youtube.com/watch?v=f5qGUhWPi6w)
