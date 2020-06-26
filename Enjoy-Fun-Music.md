@@ -25,8 +25,6 @@
 
 [Mozart Classical Music for Relaxation and Studying](https://www.youtube.com/watch?v=1rlU2WQ_Wf4)
 
-[Strauss - The Blue Danube Waltz](https://www.youtube.com/watch?v=ZRXdfKHVjVY)
-
 [study - Pachelbel's Canon](https://www.youtube.com/watch?v=qVn2YGvIv0w)
 
 [The Best of Chopin](https://www.youtube.com/watch?v=wygy721nzRc)
