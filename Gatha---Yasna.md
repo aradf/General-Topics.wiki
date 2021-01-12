@@ -11,6 +11,4 @@
 
 [نخستین نشست کلاسهای آموزشی دین زرتشتی ](https://www.youtube.com/watch?v=KUoLLUZGwmo)
 
-[گاتها و رستاخیز فرهنگی ایران دکتر خسرو خزاعی - بخش نخست ](https://www.youtube.com/watch?v=zJgAiTF4mHw)
-
 [گفت وگو با موبد کامران جمشیدی - بخش ۱ - نوروز، چهارشنبه سوری ](https://www.youtube.com/watch?v=Oz6BVD7oQsM&index=2&list=PLpkkk4IHrX7c-V_iObfdJh76CXbJpxnWL)
