@@ -45,6 +45,8 @@
 
 [Break Free Anxiety & Fear](https://www.youtube.com/watch?v=3I5L2otW4r8&t=129s)
 
+[Breaking Addiction Negative Thinking](https://www.youtube.com/watch?v=j91ST2gtR44)
+
 [Armenian music with duduk](https://www.youtube.com/watch?v=g2yKBlrU7yg)
 
 [George Winston](https://www.youtube.com/watch?v=f5qGUhWPi6w)
