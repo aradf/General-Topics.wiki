@@ -72,3 +72,5 @@
 [Rumi Silence](https://www.youtube.com/watch?v=tlJJZrriAVI)
 
 [Oceans](https://www.youtube.com/watch?v=ETnLewwT2qQ)
+
+[Fun Farsi Music](https://www.youtube.com/watch?v=sGavqoQn9T4)
