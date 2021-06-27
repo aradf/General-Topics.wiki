@@ -12,7 +12,7 @@ General
 
 [Linksys Smart Wi-Fi](http://linksyssmartwifi.com/ui/1.0.1.1468/dynamic/login.html)
 
-[Fidelity](https://login.fidelity.com)
+[Fidelity](https://www.fidelity.com)
 
 [M4Ufree](http://m4ufree.tv/)
 
