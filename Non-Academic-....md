@@ -14,6 +14,8 @@ General
 
 [Fidelity](https://www.fidelity.com)
 
+[MSN](https://www.msn.com/en-us/money/watchlist?duration=1D)
+
 [M4Ufree](http://m4ufree.tv/)
 
 [Netflix](https://www.netflix.com/Login?locale=en-US)
