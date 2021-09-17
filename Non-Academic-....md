@@ -6,8 +6,6 @@ General
 
 [Charter Spectrum](https://www.charter.com/browse/content/new-channel-lineup)
 
-[Fedora 23 on a VirtualBox VM](https://wiki.dlib.indiana.edu)
-
 [LinkedIn](https://www.linkedin.com/)
 
 [Linksys Smart Wi-Fi](http://linksyssmartwifi.com/ui/1.0.1.1468/dynamic/login.html)
