@@ -13,4 +13,4 @@
 
 [گفت وگو با موبد کامران جمشیدی - بخش ۱ - نوروز، چهارشنبه سوری ](https://www.youtube.com/watch?v=Oz6BVD7oQsM&index=2&list=PLpkkk4IHrX7c-V_iObfdJh76CXbJpxnWL)
 
-[موبد کامران جمشیدی ۲۰۲۱-۱۰-۱۱](https://www.youtube.com/watch?v=f7tchHEo8Es)
+[Mobed Kamran Jamshidi موبد کامران جمشیدی ](https://www.youtube.com/watch?v=f7tchHEo8Es)
