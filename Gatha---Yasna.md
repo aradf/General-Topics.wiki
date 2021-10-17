@@ -12,3 +12,5 @@
 [نخستین نشست کلاسهای آموزشی دین زرتشتی ](https://www.youtube.com/watch?v=KUoLLUZGwmo)
 
 [گفت وگو با موبد کامران جمشیدی - بخش ۱ - نوروز، چهارشنبه سوری ](https://www.youtube.com/watch?v=Oz6BVD7oQsM&index=2&list=PLpkkk4IHrX7c-V_iObfdJh76CXbJpxnWL)
+
+[موبد کامران جمشیدی ۲۰۲۱-۱۰-۱۱](https://www.youtube.com/watch?v=f7tchHEo8Es)
