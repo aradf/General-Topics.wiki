@@ -65,8 +65,6 @@
 
 [Behzad Aghabeigi-Rumi's Inspiration](https://www.youtube.com/watch?v=G9aBARtVbRo&list=RDG9aBARtVbRo&start_radio=1)
 
-[Dariush Song](https://www.youtube.com/watch?v=uL3GMWC_MI4)
-
 [Rumi Movlana](https://www.youtube.com/watch?v=wwSAu-Ck3v0)
 
 [Rumi Silence](https://www.youtube.com/watch?v=tlJJZrriAVI)
