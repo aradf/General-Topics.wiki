@@ -69,8 +69,4 @@
 
 [Rumi Silence](https://www.youtube.com/watch?v=tlJJZrriAVI)
 
-[Oceans](https://www.youtube.com/watch?v=ETnLewwT2qQ)
-
-[Fun Farsi Music](https://www.youtube.com/watch?v=sGavqoQn9T4)
-
 [Ancient Persian music](https://www.youtube.com/embed/Vjl_Z_rmYxk)
