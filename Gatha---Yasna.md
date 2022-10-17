@@ -14,3 +14,5 @@
 [گفت وگو با موبد کامران جمشیدی - بخش ۱ - نوروز، چهارشنبه سوری ](https://www.youtube.com/watch?v=Oz6BVD7oQsM&index=2&list=PLpkkk4IHrX7c-V_iObfdJh76CXbJpxnWL)
 
 [Mobed Kamran Jamshidi موبد کامران جمشیدی ](https://www.youtube.com/watch?v=f7tchHEo8Es)
+
+[گاتها و رستاخیز فرهنگی ایران](https://www.youtube.com/watch?v=zJgAiTF4mHw)
