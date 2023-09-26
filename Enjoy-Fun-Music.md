@@ -17,7 +17,7 @@
 
 [Clair de Lune (Extended) ](https://www.youtube.com/watch?v=ea2WoUtbzuw)
 
-[Ferdowsi Poetry](https://www.youtube.com/watch?v=dBU9YYpRgrI)
+[Ferdowsi Poetry](https://www.youtube.com/watch?v=9TbBhlrtWFE)
 
 [Fireplace - Best](https://www.youtube.com/watch?v=s_pHRnF0XZY)
 
