@@ -39,7 +39,7 @@
 
 [فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=W8p7TycT-uI)
 
-[Googoosh - Harf](https://www.youtube.com/watch?v=AWnYuCpKwu8&list=RDAWnYuCpKwu8)
+[Googoosh - Harf](https://www.youtube.com/watch?v=KoAPMUCE20U)
 
 [Googoosh - Parandeh گوگوش - پرند](https://www.youtube.com/watch?v=8CAr-tRO404&list=RD8CAr-tRO404&start_radio=1)
 
