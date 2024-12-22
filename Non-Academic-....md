@@ -16,7 +16,7 @@ General
 
 [MSN](https://www.msn.com/en-us/money/watchlist?duration=1D)
 
-[M4Ufree TV](http://m4ufree.tv/)
+[M4Ufree TV](https://www.m4uhd.tv/)
 
 [Tubi Free TV](https://tubitv.com/)
 
