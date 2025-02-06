@@ -25,3 +25,5 @@ General
 [Uber](https://login.uber.com/login)
 
 [vimeo Watch, upload and share HD videos with no ads](https://vimeo.com/)
+
+[Honeywell Welcome Hub](https://honeywell.service-now.com/esc)
