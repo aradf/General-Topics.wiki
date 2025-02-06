@@ -22,8 +22,6 @@ General
 
 [Tubi Free TV](https://tubitv.com/)
 
-[Netflix](https://www.netflix.com/Login?locale=en-US)
-
 [Uber](https://login.uber.com/login)
 
 [vimeo Watch, upload and share HD videos with no ads](https://vimeo.com/)
