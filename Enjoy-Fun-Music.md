@@ -37,6 +37,8 @@
 
 [Gatha 48-50](https://www.youtube.com/watch?v=hRN37qkHVp4)
 
+[Gatha 34, 46-47](https://www.youtube.com/watch?v=NZQm4BfmFkc)
+
 [فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=W8p7TycT-uI)
 
 [Googoosh - Harf](https://www.youtube.com/watch?v=KoAPMUCE20U)
