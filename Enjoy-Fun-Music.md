@@ -35,7 +35,7 @@
 
 [Tropical Beach](https://www.youtube.com/watch?v=qREKP9oijWI)
 
-[Yanni - Reflection Of Passion](https://www.youtube.com/watch?v=eSyZ9t05a-w)
+[Gatha 48-50](https://www.youtube.com/watch?v=hRN37qkHVp4)
 
 [فرامرز اصلانی - دیوار -](https://www.youtube.com/watch?v=W8p7TycT-uI)
 
