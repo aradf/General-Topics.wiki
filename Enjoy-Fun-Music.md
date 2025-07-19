@@ -37,6 +37,8 @@
 
 [Gatha ](https://www.youtube.com/watch?v=vo0NXm5HD9I)
 
+[Gatha 30, 51](https://www.youtube.com/watch?v=ARQI-edgyek)
+
 [Gatha 48-50](https://www.youtube.com/watch?v=hRN37qkHVp4)
 
 [Gatha 34, 46-47](https://www.youtube.com/watch?v=NZQm4BfmFkc)
