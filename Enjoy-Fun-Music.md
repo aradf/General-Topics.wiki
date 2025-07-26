@@ -69,8 +69,6 @@
 
 [Behzad Aghabeigi-Rumi's Inspiration](https://www.youtube.com/watch?v=G9aBARtVbRo&list=RDG9aBARtVbRo&start_radio=1)
 
-[Rumi Movlana](https://www.youtube.com/watch?v=wwSAu-Ck3v0)
-
 [Rumi Silence](https://www.youtube.com/watch?v=tlJJZrriAVI)
 
 [Ancient Persian music](https://www.youtube.com/embed/Vjl_Z_rmYxk)
