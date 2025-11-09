@@ -43,7 +43,7 @@
 
 [Gatha 34, 46-47](https://www.youtube.com/watch?v=NZQm4BfmFkc)
 
-[Googoosh - Harf](https://www.youtube.com/watch?v=KoAPMUCE20U)
+[Googoosh - Harf](https://www.youtube.com/watch?v=STArhVNT_g8&list=RDSTArhVNT_g8&start_radio=1)
 
 [Googoosh - Parandeh گوگوش - پرند](https://www.youtube.com/watch?v=8CAr-tRO404&list=RD8CAr-tRO404&start_radio=1)
 
