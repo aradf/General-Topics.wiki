@@ -37,6 +37,8 @@
 
 [Zarathustra Quotes I](https://www.youtube.com/watch?v=yKzDCautMag)
 
+[Zarathustra Quotes II](https://www.youtube.com/watch?v=rZzIQMXxFBI)
+
 [Gatha ](https://www.youtube.com/watch?v=vo0NXm5HD9I)
 
 [Gatha 30, 51](https://www.youtube.com/watch?v=ARQI-edgyek)
