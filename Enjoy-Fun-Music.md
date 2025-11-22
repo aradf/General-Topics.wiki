@@ -35,6 +35,8 @@
 
 [Tropical Beach](https://www.youtube.com/watch?v=qREKP9oijWI)
 
+[Zarathustra Quotes I](https://www.youtube.com/watch?v=yKzDCautMag)
+
 [Gatha ](https://www.youtube.com/watch?v=vo0NXm5HD9I)
 
 [Gatha 30, 51](https://www.youtube.com/watch?v=ARQI-edgyek)
