@@ -1,7 +1,5 @@
 General
 
-[American Nuclear Society](https://www.ans.org/)
-
 [zoom](https://www.zoom.us/)
 
 [amazon](https://www.amazon.com/)
